@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heart Attack - Web Remake</title>
+    <style>@font-face{font-family:Oswald;src:url(assets/fonts/Oswald.ttf)format("truetype");font-weight:400;font-style:normal;font-display:swap}html,body{color:#f2f2f2;background:#0e0e16;width:100%;height:100%;margin:0;font-family:Oswald,sans-serif;overflow:hidden}#loading{letter-spacing:2px;color:#9aa0b4;pointer-events:none;text-transform:uppercase;justify-content:center;align-items:center;font-size:28px;display:flex;position:absolute;inset:0}</style>
+    <script>
+      // The static splash is only for the menu route. Direct game, Spine viewer
+      // and `?splash=0` loads hide it before the first paint, so no flash.
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          if (
+            params.has("level") ||
+            params.get("viewer") === "spine" ||
+            params.get("splash") === "0"
+          ) {
+            document.documentElement.classList.add("no-splash");
+          }
+        } catch (error) {
+          // Ignore: the menu will fall back to its own splash handling.
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DiUN_C4P.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DyxTrdzo.css">
+  </head>
+  <body>
+    <div id="splash" class="splash" data-testid="splash" aria-hidden="true">
+      <img src="./assets/splash.png" alt="" />
+    </div>
+    <div id="frame">
+      <div id="app">
+        <div id="loading">Загрузка LEVEL001…</div>
+      </div>
+      <div id="menu-root" data-testid="menu-root" hidden></div>
+      <div id="hud" class="hud" data-testid="hud">
+        <div class="hud-timer">
+          <img class="hud-icon hud-icon-time" data-testid="hud-icon-time" alt="" />
+          <span class="hud-best" data-testid="hud-best">--.---</span>
+          <span class="hud-time" data-testid="hud-time">00.000</span>
+        </div>
+        <div class="hud-wallet">
+          <img class="hud-icon hud-icon-money" data-testid="hud-icon-money" alt="" />
+          <span class="hud-wallet-value" data-testid="hud-coins-value">0</span>
+        </div>
+        <div class="hud-deaths">
+          <img
+            class="hud-icon hud-icon-deaths"
+            data-testid="hud-icon-deaths"
+            alt=""
+          />
+          <span class="hud-deaths-value" data-testid="hud-deaths">0</span>
+        </div>
+        <div class="hud-status" data-testid="hud-status" data-status="playing" hidden></div>
+        <div id="touch-controls" class="touch-controls" data-testid="touch-controls" hidden></div>
+        <div id="level-menu" class="level-menu" data-testid="level-menu" hidden>
+          <label class="level-menu-label" for="level-select">УРОВЕНЬ</label>
+          <select id="level-select" class="level-select" data-testid="level-select"></select>
+          <button
+            type="button"
+            id="next-level"
+            class="level-next"
+            data-testid="next-level"
+            hidden
+          >
+            ДАЛЬШЕ
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="spine-viewer" class="spine-viewer" data-testid="spine-viewer" hidden></div>
+  </body>
+</html>

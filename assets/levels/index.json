@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "id": "LEVEL001",
+      "file": "LEVEL001.json",
+      "name": "LEVELTUTO001-A",
+      "order": 0,
+      "counts": {
+        "layers": 24,
+        "objects": 317,
+        "behaviours": 143,
+        "collisions": 93,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL002",
+      "file": "LEVEL002.json",
+      "name": "LEVELTUTO001-B",
+      "order": 1,
+      "counts": {
+        "layers": 24,
+        "objects": 349,
+        "behaviours": 149,
+        "collisions": 91,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL003",
+      "file": "LEVEL003.json",
+      "name": "LEVEL001",
+      "order": 2,
+      "counts": {
+        "layers": 23,
+        "objects": 271,
+        "behaviours": 139,
+        "collisions": 87,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL004",
+      "file": "LEVEL004.json",
+      "name": "LEVEL002",
+      "order": 3,
+      "counts": {
+        "layers": 23,
+        "objects": 276,
+        "behaviours": 140,
+        "collisions": 88,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL005",
+      "file": "LEVEL005.json",
+      "name": "LEVEL003",
+      "order": 4,
+      "counts": {
+        "layers": 23,
+        "objects": 259,
+        "behaviours": 137,
+        "collisions": 87,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL006",
+      "file": "LEVEL006.json",
+      "name": "LEVEL004",
+      "order": 5,
+      "counts": {
+        "layers": 23,
+        "objects": 299,
+        "behaviours": 138,
+        "collisions": 87,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL007",
+      "file": "LEVEL007.json",
+      "name": "LEVEL005",
+      "order": 6,
+      "counts": {
+        "layers": 23,
+        "objects": 275,
+        "behaviours": 146,
+        "collisions": 93,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL008",
+      "file": "LEVEL008.json",
+      "name": "LEVEL006",
+      "order": 7,
+      "counts": {
+        "layers": 23,
+        "objects": 287,
+        "behaviours": 138,
+        "collisions": 87,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL009",
+      "file": "LEVEL009.json",
+      "name": "LEVEL007",
+      "order": 8,
+      "counts": {
+        "layers": 23,
+        "objects": 290,
+        "behaviours": 137,
+        "collisions": 88,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL010",
+      "file": "LEVEL010.json",
+      "name": "LEVEL008",
+      "order": 9,
+      "counts": {
+        "layers": 23,
+        "objects": 268,
+        "behaviours": 138,
+        "collisions": 87,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL105",
+      "file": "LEVEL105.json",
+      "name": "W2LEVEL005",
+      "order": 10,
+      "counts": {
+        "layers": 23,
+        "objects": 317,
+        "behaviours": 162,
+        "collisions": 130,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL201",
+      "file": "LEVEL201.json",
+      "name": "W3LEVEL001",
+      "order": 11,
+      "counts": {
+        "layers": 23,
+        "objects": 440,
+        "behaviours": 203,
+        "collisions": 232,
+        "tileLayers": 2,
+        "events": 51
+      }
+    },
+    {
+      "id": "LEVEL204",
+      "file": "LEVEL204.json",
+      "name": "W3LEVEL004",
+      "order": 12,
+      "counts": {
+        "layers": 23,
+        "objects": 410,
+        "behaviours": 179,
+        "collisions": 116,
+        "tileLayers": 2,
+        "events": 51
+      }
+    }
+  ]
+}

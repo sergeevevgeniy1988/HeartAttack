@@ -1,0 +1,2051 @@
+{
+  "count": 341,
+  "rows": [
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-glow-2",
+      "region": "obstacle-antena-glow-2",
+      "found": true
+    },
+    {
+      "skeleton": "antena",
+      "attachment": "obstacle-antena-base",
+      "region": "obstacle-antena-base",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/extremidad",
+      "region": "Char00/Muerte/extremidad",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/extremidad",
+      "region": "Char00/Muerte/extremidad",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/extremidad",
+      "region": "Char00/Muerte/extremidad",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p1b",
+      "region": "Char00/Muerte/p1b",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p1a",
+      "region": "Char00/Muerte/p1a",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p1c",
+      "region": "Char00/Muerte/p1c",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p1d",
+      "region": "Char00/Muerte/p1d",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/extremidad",
+      "region": "Char00/Muerte/extremidad",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p-cenizas",
+      "region": "Char00/Muerte/p-cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p-cenizas",
+      "region": "Char00/Muerte/p-cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p-cenizas",
+      "region": "Char00/Muerte/p-cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p-cenizas",
+      "region": "Char00/Muerte/p-cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/ojos",
+      "region": "Char00/Muerte/ojos",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-00-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/brazo",
+      "region": "Char00/Para todas las poses/brazo",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/pierna",
+      "region": "Char00/Para todas las poses/pierna",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/pierna",
+      "region": "Char00/Para todas las poses/pierna",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Escorso/escorso-cuernitos",
+      "region": "Char00/Escorso/escorso-cuernitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Escorso/escorso-body",
+      "region": "Char00/Escorso/escorso-body",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/Capa 61",
+      "region": "Char00/Para todas las poses/Capa 61",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/Capa 61",
+      "region": "Char00/Para todas las poses/Capa 61",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/Capa 63",
+      "region": "Char00/Para todas las poses/Capa 63",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/Capa 63",
+      "region": "Char00/Para todas las poses/Capa 63",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/ojo-pupila",
+      "region": "Char00/Para todas las poses/ojo-pupila",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/ojo-pupila",
+      "region": "Char00/Para todas las poses/ojo-pupila",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Escorso/escorso-boca",
+      "region": "Char00/Escorso/escorso-boca",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Escorso/escorso-dientes",
+      "region": "Char00/Escorso/escorso-dientes",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/brazo",
+      "region": "Char00/Para todas las poses/brazo",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/ojo-parpado-inferior",
+      "region": "Char00/Para todas las poses/ojo-parpado-inferior",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/ojo-parpado-inferior",
+      "region": "Char00/Para todas las poses/ojo-parpado-inferior",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/ojo-parpado-superior",
+      "region": "Char00/Para todas las poses/ojo-parpado-superior",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Para todas las poses/ojo-parpado-superior",
+      "region": "Char00/Para todas las poses/ojo-parpado-superior",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Efects/s1",
+      "region": "Char00/Efects/s1",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Efects/s2",
+      "region": "Char00/Efects/s2",
+      "found": true
+    },
+    {
+      "skeleton": "char-00",
+      "attachment": "Char00/Efects/s3",
+      "region": "Char00/Efects/s3",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/extremidad_2",
+      "region": "Char01/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/extremidad_3",
+      "region": "Char01/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/extremidad_1",
+      "region": "Char01/Muerte/extremidad_1",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/p2b",
+      "region": "Char01/Muerte/p2b",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/p2a",
+      "region": "Char01/Muerte/p2a",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/p2c",
+      "region": "Char01/Muerte/p2c",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/p2d",
+      "region": "Char01/Muerte/p2d",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/extremidad_1",
+      "region": "Char01/Muerte/extremidad_1",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/p2_cenizas",
+      "region": "Char01/Muerte/p2_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/p2_cenizas2",
+      "region": "Char01/Muerte/p2_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/p2_cenizas3",
+      "region": "Char01/Muerte/p2_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/p2_cenizas4",
+      "region": "Char01/Muerte/p2_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char01/Muerte/ojos",
+      "region": "Char01/Muerte/ojos",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-01-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/brazo-izq",
+      "region": "Char01/brazo-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/pata-der",
+      "region": "Char01/pata-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/pata-izq",
+      "region": "Char01/pata-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/antena-frontal-02",
+      "region": "Char01/antena-frontal-02",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/antena-trasera-01",
+      "region": "Char01/antena-trasera-01",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/body",
+      "region": "Char01/body",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/antena-frontal-02",
+      "region": "Char01/antena-frontal-02",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/antena-frontal-01",
+      "region": "Char01/antena-frontal-01",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/boca",
+      "region": "Char01/boca",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/brazo-izq",
+      "region": "Char01/brazo-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/contorno-ojo2",
+      "region": "Char01/contorno-ojo2",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/contorno-ojo2",
+      "region": "Char01/contorno-ojo2",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/ceja-izq",
+      "region": "Char01/ceja-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/ceja-izq",
+      "region": "Char01/ceja-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/Shape 10",
+      "region": "Char01/Shape 10",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/Shape 10",
+      "region": "Char01/Shape 10",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/parpado-der-00",
+      "region": "Char01/parpado-der-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/parpado-der-00",
+      "region": "Char01/parpado-der-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/parpado-izq-00",
+      "region": "Char01/parpado-izq-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-01",
+      "attachment": "Char01/parpado-izq-00",
+      "region": "Char01/parpado-izq-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/estela-03",
+      "region": "Char02/estela-03",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/estela-03",
+      "region": "Char02/estela-03",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/estela-03",
+      "region": "Char02/estela-03",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/p2b",
+      "region": "Char02/Muerte/p2b",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/estela-03",
+      "region": "Char02/estela-03",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/estela-03",
+      "region": "Char02/estela-03",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/p2a",
+      "region": "Char02/Muerte/p2a",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/p2c",
+      "region": "Char02/Muerte/p2c",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/p2d",
+      "region": "Char02/Muerte/p2d",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/estela-03",
+      "region": "Char02/estela-03",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/p2_cenizas",
+      "region": "Char02/Muerte/p2_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/p2_cenizas",
+      "region": "Char02/Muerte/p2_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/p2_cenizas",
+      "region": "Char02/Muerte/p2_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/p2_cenizas",
+      "region": "Char02/Muerte/p2_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-dead",
+      "attachment": "Char02/Muerte/ojos",
+      "region": "Char02/Muerte/ojos",
+      "found": true
+    },
+    {
+      "skeleton": "char-02-particle",
+      "attachment": "Char02/estela-03",
+      "region": "Char02/estela-03",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/estela-01",
+      "region": "Char02/estela-01",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/Estela-00",
+      "region": "Char02/Estela-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/body",
+      "region": "Char02/body",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/contorno-ojo2",
+      "region": "Char02/contorno-ojo2",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/pupila-der",
+      "region": "Char02/pupila-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/parpado-inferior-izq",
+      "region": "Char02/parpado-inferior-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/parpado-superior-izq",
+      "region": "Char02/parpado-superior-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/contorno-ojo2",
+      "region": "Char02/contorno-ojo2",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/pupila-der",
+      "region": "Char02/pupila-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/parpado-inferior-izq",
+      "region": "Char02/parpado-inferior-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/parpado-superior-izq",
+      "region": "Char02/parpado-superior-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-02",
+      "attachment": "Char02/ligth",
+      "region": "Char02/ligth",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/extremidad_2",
+      "region": "Char03/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/extremidad_2",
+      "region": "Char03/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/extremidad_1",
+      "region": "Char03/Muerte/extremidad_1",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/p3b",
+      "region": "Char03/Muerte/p3b",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/extremidad_2",
+      "region": "Char03/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/extremidad_2",
+      "region": "Char03/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/p3a",
+      "region": "Char03/Muerte/p3a",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/p3c",
+      "region": "Char03/Muerte/p3c",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/p3d",
+      "region": "Char03/Muerte/p3d",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/extremidad_1",
+      "region": "Char03/Muerte/extremidad_1",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/p3-cenizas",
+      "region": "Char03/Muerte/p3-cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/p3-cenizas2",
+      "region": "Char03/Muerte/p3-cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/p3-cenizas3",
+      "region": "Char03/Muerte/p3-cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/p3-cenizas4",
+      "region": "Char03/Muerte/p3-cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char03/Muerte/ojo",
+      "region": "Char03/Muerte/ojo",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-03-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/brazo-izq",
+      "region": "Char03/brazo-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/pie-izq2",
+      "region": "Char03/pie-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/pie-izq",
+      "region": "Char03/pie-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/pie-der",
+      "region": "Char03/pie-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/pie-der",
+      "region": "Char03/pie-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/body",
+      "region": "Char03/body",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/brazo-izq",
+      "region": "Char03/brazo-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/ojo",
+      "region": "Char03/ojo",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/pupila",
+      "region": "Char03/pupila",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/parado-inferior",
+      "region": "Char03/parado-inferior",
+      "found": true
+    },
+    {
+      "skeleton": "char-03",
+      "attachment": "Char03/parpado-superior",
+      "region": "Char03/parpado-superior",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/extremidad_particula",
+      "region": "Char04/Muerte/extremidad_particula",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/extremidad_particula",
+      "region": "Char04/Muerte/extremidad_particula",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/extremidad_particula",
+      "region": "Char04/Muerte/extremidad_particula",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5b",
+      "region": "Char04/Muerte/p5b",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/extremidad_particula",
+      "region": "Char04/Muerte/extremidad_particula",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/extremidad_particula",
+      "region": "Char04/Muerte/extremidad_particula",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5a",
+      "region": "Char04/Muerte/p5a",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5c",
+      "region": "Char04/Muerte/p5c",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5d",
+      "region": "Char04/Muerte/p5d",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/extremidad_particula",
+      "region": "Char04/Muerte/extremidad_particula",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/blood",
+      "region": "Char04/Muerte/blood",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/blood",
+      "region": "Char04/Muerte/blood",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/blood",
+      "region": "Char04/Muerte/blood",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/blood",
+      "region": "Char04/Muerte/blood",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/blood",
+      "region": "Char04/Muerte/blood",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/blood",
+      "region": "Char04/Muerte/blood",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5_cenizas",
+      "region": "Char04/Muerte/p5_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5_cenizas",
+      "region": "Char04/Muerte/p5_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5_cenizas",
+      "region": "Char04/Muerte/p5_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5_cenizas",
+      "region": "Char04/Muerte/p5_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-04-dead",
+      "attachment": "Char04/Muerte/p5_ojos",
+      "region": "Char04/Muerte/p5_ojos",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/body",
+      "region": "Char04/body",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/contorno-ojo",
+      "region": "Char04/contorno-ojo",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/contorno-ojo",
+      "region": "Char04/contorno-ojo",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/pupila-izq",
+      "region": "Char04/pupila-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/pupila-izq",
+      "region": "Char04/pupila-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/parpado-bajo-00",
+      "region": "Char04/parpado-bajo-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/parpado-bajo-00",
+      "region": "Char04/parpado-bajo-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/parpado-alto-00",
+      "region": "Char04/parpado-alto-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/parpado-alto-00",
+      "region": "Char04/parpado-alto-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-04",
+      "attachment": "Char04/boca",
+      "region": "Char04/boca",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/extremidad_1",
+      "region": "Char05/Muerte/extremidad_1",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/extremidad_2",
+      "region": "Char05/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/p4b",
+      "region": "Char05/Muerte/p4b",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/p4a",
+      "region": "Char05/Muerte/p4a",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/p4c",
+      "region": "Char05/Muerte/p4c",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/p4d",
+      "region": "Char05/Muerte/p4d",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/p4_cenizas",
+      "region": "Char05/Muerte/p4_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/p4_cenizas",
+      "region": "Char05/Muerte/p4_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/p4_cenizas",
+      "region": "Char05/Muerte/p4_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/p4_cenizas",
+      "region": "Char05/Muerte/p4_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char05/Muerte/ojos",
+      "region": "Char05/Muerte/ojos",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-05-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/pata-trasera-02",
+      "region": "Char05/pata-trasera-02",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/pata-trasera-01",
+      "region": "Char05/pata-trasera-01",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/pata-delantera-02",
+      "region": "Char05/pata-delantera-02",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/pata-delantera-01",
+      "region": "Char05/pata-delantera-01",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/Shape 13",
+      "region": "Char05/Shape 13",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/cuerno-02",
+      "region": "Char05/cuerno-02",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/cuerno-01",
+      "region": "Char05/cuerno-01",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/body",
+      "region": "Char05/body",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/ojo-base",
+      "region": "Char05/ojo-base",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/ojo-base",
+      "region": "Char05/ojo-base",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/pupila-der",
+      "region": "Char05/pupila-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/pupila-der",
+      "region": "Char05/pupila-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/parpado-bajo-00",
+      "region": "Char05/parpado-bajo-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/parpado-alto-00",
+      "region": "Char05/parpado-alto-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/parpado-bajo-00",
+      "region": "Char05/parpado-bajo-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/parpado-alto-00",
+      "region": "Char05/parpado-alto-00",
+      "found": true
+    },
+    {
+      "skeleton": "char-05",
+      "attachment": "Char05/boca",
+      "region": "Char05/boca",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/extremidad_2",
+      "region": "Char06/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/extremidad_2",
+      "region": "Char06/Muerte/extremidad_2",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/extremidad_3",
+      "region": "Char06/Muerte/extremidad_3",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/p6b",
+      "region": "Char06/Muerte/p6b",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/extremidad_1",
+      "region": "Char06/Muerte/extremidad_1",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/extremidad_1",
+      "region": "Char06/Muerte/extremidad_1",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/p6a",
+      "region": "Char06/Muerte/p6a",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/p6c",
+      "region": "Char06/Muerte/p6c",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/p6d",
+      "region": "Char06/Muerte/p6d",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/extremidad_3",
+      "region": "Char06/Muerte/extremidad_3",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/blod-1",
+      "region": "Char00/Muerte/blod-1",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/bolaenergia",
+      "region": "Char00/Muerte/bolaenergia",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/p6_cenizas",
+      "region": "Char06/Muerte/p6_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/p6_cenizas",
+      "region": "Char06/Muerte/p6_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/p6_cenizas",
+      "region": "Char06/Muerte/p6_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/p6_cenizas",
+      "region": "Char06/Muerte/p6_cenizas",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char06/Muerte/ojos",
+      "region": "Char06/Muerte/ojos",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-06-dead",
+      "attachment": "Char00/Muerte/p-pedacitos",
+      "region": "Char00/Muerte/p-pedacitos",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/ala-der",
+      "region": "Char06/ala-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/brazo-izq",
+      "region": "Char06/brazo-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/pierna-izq",
+      "region": "Char06/pierna-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/pierna-der",
+      "region": "Char06/pierna-der",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/ala-izq",
+      "region": "Char06/ala-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/body",
+      "region": "Char06/body",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/brazo-izq",
+      "region": "Char06/brazo-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/Layer 71",
+      "region": "Char06/Layer 71",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/Group 27",
+      "region": "Char06/Group 27",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/Group 27",
+      "region": "Char06/Group 27",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/parpado-inferior-izq",
+      "region": "Char06/parpado-inferior-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/parpado-sup-izq",
+      "region": "Char06/parpado-sup-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/parpado-inferior-izq",
+      "region": "Char06/parpado-inferior-izq",
+      "found": true
+    },
+    {
+      "skeleton": "char-06",
+      "attachment": "Char06/parpado-sup-izq",
+      "region": "Char06/parpado-sup-izq",
+      "found": true
+    },
+    {
+      "skeleton": "coin",
+      "attachment": "ig-coin-gold",
+      "region": "ig-coin-gold",
+      "found": true
+    },
+    {
+      "skeleton": "coin",
+      "attachment": "coin",
+      "region": "coin",
+      "found": true
+    },
+    {
+      "skeleton": "goal",
+      "attachment": "meta",
+      "region": "meta",
+      "found": true
+    },
+    {
+      "skeleton": "lock",
+      "attachment": "ui-bg-lock-02",
+      "region": "ui-bg-lock-02",
+      "found": true
+    },
+    {
+      "skeleton": "lock",
+      "attachment": "ui-bg-lock-01",
+      "region": "ui-bg-lock-01",
+      "found": true
+    },
+    {
+      "skeleton": "lock",
+      "attachment": "ui-star",
+      "region": "ui-star",
+      "found": true
+    },
+    {
+      "skeleton": "lock",
+      "attachment": "x",
+      "region": "x",
+      "found": true
+    },
+    {
+      "skeleton": "missilelauncher",
+      "attachment": "obstacle-rocket-launcher",
+      "region": "obstacle-rocket-launcher",
+      "found": true
+    },
+    {
+      "skeleton": "missilelauncher",
+      "attachment": "obstacle-rocket-launcher-fire",
+      "region": "obstacle-rocket-launcher-fire",
+      "found": true
+    },
+    {
+      "skeleton": "quests",
+      "attachment": "quests01",
+      "region": "ui-bg-btn-naranja-grande",
+      "found": true
+    },
+    {
+      "skeleton": "quests",
+      "attachment": "ui-bg-btn-naranja-grande",
+      "region": "ui-bg-btn-naranja-grande",
+      "found": true
+    },
+    {
+      "skeleton": "quests",
+      "attachment": "gradient",
+      "region": "gradient",
+      "found": true
+    },
+    {
+      "skeleton": "quests",
+      "attachment": "ring",
+      "region": "ring",
+      "found": true
+    },
+    {
+      "skeleton": "quests",
+      "attachment": "ring",
+      "region": "ring",
+      "found": true
+    },
+    {
+      "skeleton": "quests",
+      "attachment": "quests02",
+      "region": "quests02",
+      "found": true
+    },
+    {
+      "skeleton": "quests",
+      "attachment": "arrow",
+      "region": "arrow",
+      "found": true
+    },
+    {
+      "skeleton": "sawthrower",
+      "attachment": "obstacle-lanza-sierras",
+      "region": "obstacle-lanza-sierras",
+      "found": true
+    },
+    {
+      "skeleton": "sawthrower",
+      "attachment": "obstacle-lanza-sierras-light",
+      "region": "obstacle-lanza-sierras-light",
+      "found": true
+    },
+    {
+      "skeleton": "special",
+      "attachment": "power/ANIM_00",
+      "region": "power/ANIM_00",
+      "found": true
+    },
+    {
+      "skeleton": "special",
+      "attachment": "power/ANIM_00",
+      "region": "power/ANIM_00",
+      "found": true
+    },
+    {
+      "skeleton": "special",
+      "attachment": "power/ANIM_01",
+      "region": "power/ANIM_01",
+      "found": true
+    },
+    {
+      "skeleton": "special",
+      "attachment": "power/ANIM_02",
+      "region": "power/ANIM_02",
+      "found": true
+    },
+    {
+      "skeleton": "special",
+      "attachment": "power/ANIM_02",
+      "region": "power/ANIM_02",
+      "found": true
+    },
+    {
+      "skeleton": "special",
+      "attachment": "power/ANIM_03",
+      "region": "power/ANIM_03",
+      "found": true
+    },
+    {
+      "skeleton": "spikes",
+      "attachment": "Obstacle-pinches2-b0",
+      "region": "obstacle-pinches2-b0",
+      "found": true
+    },
+    {
+      "skeleton": "spikes",
+      "attachment": "Obstacle-pinches2-b0",
+      "region": "obstacle-pinches2-b0",
+      "found": true
+    },
+    {
+      "skeleton": "spikes",
+      "attachment": "Obstacle-pinches2-b1",
+      "region": "obstacle-pinches2-b1",
+      "found": true
+    },
+    {
+      "skeleton": "spikes",
+      "attachment": "Obstacle-pinches2-b1",
+      "region": "obstacle-pinches2-b1",
+      "found": true
+    },
+    {
+      "skeleton": "spikes",
+      "attachment": "Obstacle-pinches2-b2",
+      "region": "obstacle-pinches2-b2",
+      "found": true
+    },
+    {
+      "skeleton": "spikes",
+      "attachment": "Obstacle-pinches2-b2",
+      "region": "obstacle-pinches2-b2",
+      "found": true
+    }
+  ]
+}
