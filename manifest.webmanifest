@@ -1,11 +1,10 @@
 {
   "name": "Heart Attack - Web Remake",
   "short_name": "Heart Attack",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
-  "display": "fullscreen",
-  "display_override": ["fullscreen", "standalone"],
-  "orientation": "landscape",
+  "display": "standalone",
   "background_color": "#0e0e16",
   "theme_color": "#0e0e16",
   "icons": [
