@@ -14,15 +14,14 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Heart Attack" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <style>@font-face{font-family:Oswald;src:url(assets/fonts/Oswald.ttf)format("truetype");font-weight:400;font-style:normal;font-display:swap}html,body{color:#f2f2f2;background:#0e0e16;width:100%;height:100%;margin:0;font-family:Oswald,sans-serif;overflow:hidden}#loading{letter-spacing:2px;color:#9aa0b4;pointer-events:none;text-transform:uppercase;justify-content:center;align-items:center;font-size:28px;display:flex;position:absolute;inset:0}</style>
+    <style>@font-face{font-family:Oswald;src:url(./assets/fonts/Oswald.ttf)format("truetype");font-weight:400;font-style:normal;font-display:swap}html,body{color:#f2f2f2;background:#0e0e16;width:100%;height:100%;margin:0;font-family:Oswald,sans-serif;overflow:hidden}#loading{letter-spacing:2px;color:#9aa0b4;pointer-events:none;text-transform:uppercase;justify-content:center;align-items:center;font-size:28px;display:flex;position:absolute;inset:0}</style>
     <script>
-      // The static splash is only for the menu route. Direct game, Spine viewer
+      // The splash belongs to the menu: every run starts there. The Spine viewer
       // and `?splash=0` loads hide it before the first paint, so no flash.
       (function () {
         try {
           var params = new URLSearchParams(window.location.search);
           if (
-            params.has("level") ||
             params.get("viewer") === "spine" ||
             params.get("splash") === "0"
           ) {
@@ -33,8 +32,8 @@
         }
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-BBwGgth9.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DO8EOg-l.css">
+    <script type="module" crossorigin src="./assets/index-D4ewUwV6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D3XxVmPg.css">
   </head>
   <body>
     <div
@@ -75,7 +74,7 @@
     </div>
     <div id="frame">
       <div id="app">
-        <div id="loading">Загрузка LEVEL001…</div>
+        <div id="loading"></div>
       </div>
       <div id="menu-root" data-testid="menu-root" hidden></div>
       <div id="hud" class="hud" data-testid="hud">

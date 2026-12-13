@@ -153,7 +153,8 @@
         "collisions": 130,
         "tileLayers": 2,
         "events": 51
-      }
+      },
+      "menu": false
     },
     {
       "id": "LEVEL201",
@@ -167,7 +168,8 @@
         "collisions": 232,
         "tileLayers": 2,
         "events": 51
-      }
+      },
+      "menu": false
     },
     {
       "id": "LEVEL204",
@@ -181,7 +183,8 @@
         "collisions": 116,
         "tileLayers": 2,
         "events": 51
-      }
+      },
+      "menu": false
     }
   ]
 }
