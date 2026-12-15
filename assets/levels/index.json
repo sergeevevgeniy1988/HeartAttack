@@ -13,6 +13,10 @@
         "collisions": 93,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [],
+        "goldenIds": []
       }
     },
     {
@@ -27,6 +31,10 @@
         "collisions": 91,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [],
+        "goldenIds": []
       }
     },
     {
@@ -41,6 +49,16 @@
         "collisions": 87,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          19
+        ],
+        "goldenIds": [
+          29,
+          39,
+          41
+        ]
       }
     },
     {
@@ -55,6 +73,16 @@
         "collisions": 88,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          29
+        ],
+        "goldenIds": [
+          32,
+          43,
+          54
+        ]
       }
     },
     {
@@ -69,6 +97,16 @@
         "collisions": 87,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          28
+        ],
+        "goldenIds": [
+          19,
+          25,
+          29
+        ]
       }
     },
     {
@@ -83,6 +121,16 @@
         "collisions": 87,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          88
+        ],
+        "goldenIds": [
+          79,
+          81,
+          84
+        ]
       }
     },
     {
@@ -97,6 +145,16 @@
         "collisions": 93,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          54
+        ],
+        "goldenIds": [
+          51,
+          53,
+          56
+        ]
       }
     },
     {
@@ -111,6 +169,16 @@
         "collisions": 87,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          88
+        ],
+        "goldenIds": [
+          85,
+          87,
+          90
+        ]
       }
     },
     {
@@ -125,6 +193,17 @@
         "collisions": 88,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          79
+        ],
+        "goldenIds": [
+          76,
+          78,
+          81,
+          83
+        ]
       }
     },
     {
@@ -139,13 +218,212 @@
         "collisions": 87,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          51
+        ],
+        "goldenIds": [
+          50,
+          53,
+          55
+        ]
+      }
+    },
+    {
+      "id": "LEVEL011",
+      "file": "LEVEL011.json",
+      "name": "LEVEL009",
+      "order": 10,
+      "counts": {
+        "layers": 23,
+        "objects": 263,
+        "behaviours": 149,
+        "collisions": 103,
+        "tileLayers": 2,
+        "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          37
+        ],
+        "goldenIds": [
+          31,
+          38
+        ]
+      }
+    },
+    {
+      "id": "LEVEL012",
+      "file": "LEVEL012.json",
+      "name": "LEVEL010",
+      "order": 11,
+      "counts": {
+        "layers": 23,
+        "objects": 269,
+        "behaviours": 147,
+        "collisions": 107,
+        "tileLayers": 2,
+        "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          61
+        ],
+        "goldenIds": [
+          58,
+          63
+        ]
+      }
+    },
+    {
+      "id": "LEVEL013",
+      "file": "LEVEL013.json",
+      "name": "LEVEL011",
+      "order": 12,
+      "counts": {
+        "layers": 23,
+        "objects": 272,
+        "behaviours": 152,
+        "collisions": 113,
+        "tileLayers": 2,
+        "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          65
+        ],
+        "goldenIds": [
+          62,
+          66
+        ]
+      }
+    },
+    {
+      "id": "LEVEL014",
+      "file": "LEVEL014.json",
+      "name": "LEVEL012",
+      "order": 13,
+      "counts": {
+        "layers": 23,
+        "objects": 331,
+        "behaviours": 150,
+        "collisions": 98,
+        "tileLayers": 2,
+        "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          169
+        ],
+        "goldenIds": [
+          166,
+          168
+        ]
+      }
+    },
+    {
+      "id": "LEVEL015",
+      "file": "LEVEL015.json",
+      "name": "LEVEL013",
+      "order": 14,
+      "counts": {
+        "layers": 23,
+        "objects": 290,
+        "behaviours": 151,
+        "collisions": 103,
+        "tileLayers": 2,
+        "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          76
+        ],
+        "goldenIds": [
+          70,
+          75,
+          78
+        ]
+      }
+    },
+    {
+      "id": "LEVEL016",
+      "file": "LEVEL016.json",
+      "name": "LEVEL014",
+      "order": 15,
+      "counts": {
+        "layers": 23,
+        "objects": 327,
+        "behaviours": 139,
+        "collisions": 90,
+        "tileLayers": 2,
+        "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          148
+        ],
+        "goldenIds": [
+          145,
+          147,
+          150
+        ]
+      }
+    },
+    {
+      "id": "LEVEL017",
+      "file": "LEVEL017.json",
+      "name": "LEVEL015",
+      "order": 16,
+      "counts": {
+        "layers": 23,
+        "objects": 282,
+        "behaviours": 146,
+        "collisions": 95,
+        "tileLayers": 2,
+        "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          76
+        ],
+        "goldenIds": [
+          70,
+          75,
+          78
+        ]
+      }
+    },
+    {
+      "id": "LEVEL018",
+      "file": "LEVEL018.json",
+      "name": "LEVEL016",
+      "order": 17,
+      "counts": {
+        "layers": 23,
+        "objects": 326,
+        "behaviours": 149,
+        "collisions": 98,
+        "tileLayers": 2,
+        "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          139,
+          142
+        ],
+        "goldenIds": [
+          138,
+          143,
+          145
+        ]
       }
     },
     {
       "id": "LEVEL105",
       "file": "LEVEL105.json",
       "name": "W2LEVEL005",
-      "order": 10,
+      "order": 18,
       "counts": {
         "layers": 23,
         "objects": 317,
@@ -154,13 +432,22 @@
         "tileLayers": 2,
         "events": 51
       },
+      "collectibles": {
+        "coinIds": [
+          93
+        ],
+        "goldenIds": [
+          102,
+          104
+        ]
+      },
       "menu": false
     },
     {
       "id": "LEVEL201",
       "file": "LEVEL201.json",
       "name": "W3LEVEL001",
-      "order": 11,
+      "order": 19,
       "counts": {
         "layers": 23,
         "objects": 440,
@@ -169,13 +456,22 @@
         "tileLayers": 2,
         "events": 51
       },
+      "collectibles": {
+        "coinIds": [
+          146
+        ],
+        "goldenIds": [
+          236,
+          240
+        ]
+      },
       "menu": false
     },
     {
       "id": "LEVEL204",
       "file": "LEVEL204.json",
       "name": "W3LEVEL004",
-      "order": 12,
+      "order": 20,
       "counts": {
         "layers": 23,
         "objects": 410,
@@ -183,6 +479,16 @@
         "collisions": 116,
         "tileLayers": 2,
         "events": 51
+      },
+      "collectibles": {
+        "coinIds": [
+          122
+        ],
+        "goldenIds": [
+          141,
+          143,
+          145
+        ]
       },
       "menu": false
     }

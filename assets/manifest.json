@@ -6,11 +6,11 @@
     "spriteAtlases": 10,
     "spineSkeletons": 24,
     "spineMappingRows": 341,
-    "levels": 13,
+    "levels": 21,
     "wav": 30,
     "mp3": 2,
     "fonts": 1,
-    "totalFiles": 737
+    "totalFiles": 745
   },
   "paths": {
     "spritesIndex": "sprites/index.json",
@@ -153,8 +153,8 @@
       "sha256": "cd0547f01359b99440e1be6900d168b3076591cf56303c01131080e33c504752"
     },
     "levels/index.json": {
-      "size": 3999,
-      "sha256": "9e4550a162f268b3cfd804a977d2e6fbd67f3aa4bf53c9f6b2d72064770157ac"
+      "size": 9594,
+      "sha256": "b443e2e0dc4d129afb1ae6d4c19d58f174c0889a52567246a5f4dbf995a07f04"
     },
     "levels/LEVEL001.json": {
       "size": 554536,
@@ -195,6 +195,38 @@
     "levels/LEVEL010.json": {
       "size": 502142,
       "sha256": "6ef9adf1196d456f3d0f7af2512f11c2bbade728664c35a571196d6d492044b1"
+    },
+    "levels/LEVEL011.json": {
+      "size": 494108,
+      "sha256": "a7e8b38d390a2a378d9ab7956a7e99cc3468ec08a1d15bd9af074067230f3b3a"
+    },
+    "levels/LEVEL012.json": {
+      "size": 492445,
+      "sha256": "f25d22526cc6a3e0f8a4cf9bffbfc1eb728003ff1cd23bae33306d904aa535d7"
+    },
+    "levels/LEVEL013.json": {
+      "size": 525767,
+      "sha256": "54493971d1c860ea8a973a9656688266ffab4e99a57f7991abc97f7fcdd43a52"
+    },
+    "levels/LEVEL014.json": {
+      "size": 590982,
+      "sha256": "ae480466a590a3e5e8751bb7e2b37dee6790232accb7b1f13d829618cb6e474f"
+    },
+    "levels/LEVEL015.json": {
+      "size": 529038,
+      "sha256": "edc2f00d9f66341e4dc2d07fc2860c30e98b222803b229f65e0f1dafb2b91f9a"
+    },
+    "levels/LEVEL016.json": {
+      "size": 618488,
+      "sha256": "a28a51c2d73077c1ef40fb68372cfd271059dd86d4817692a3c61dfbb6a0e0d1"
+    },
+    "levels/LEVEL017.json": {
+      "size": 539585,
+      "sha256": "089efe30a868d88b6d5afb2aca16b53a92295c992b770deb22ee3f72a2290f54"
+    },
+    "levels/LEVEL018.json": {
+      "size": 612114,
+      "sha256": "277c02b09d9edb49390a7677c80d99d3ce2bac5b4be75bebec09450ec6e6a56e"
     },
     "levels/LEVEL105.json": {
       "size": 591593,
