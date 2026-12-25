@@ -7,12 +7,11 @@
       "name": "LEVELTUTO001-A",
       "order": 0,
       "counts": {
-        "layers": 24,
-        "objects": 317,
-        "behaviours": 143,
-        "collisions": 93,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 10,
+        "objects": 99,
+        "behaviours": 19,
+        "collisions": 10,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [],
@@ -25,12 +24,11 @@
       "name": "LEVELTUTO001-B",
       "order": 1,
       "counts": {
-        "layers": 24,
-        "objects": 349,
-        "behaviours": 149,
-        "collisions": 91,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 10,
+        "objects": 131,
+        "behaviours": 25,
+        "collisions": 8,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [],
@@ -43,12 +41,11 @@
       "name": "LEVEL001",
       "order": 2,
       "counts": {
-        "layers": 23,
-        "objects": 271,
-        "behaviours": 139,
-        "collisions": 87,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 53,
+        "behaviours": 15,
+        "collisions": 4,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -67,12 +64,11 @@
       "name": "LEVEL002",
       "order": 3,
       "counts": {
-        "layers": 23,
-        "objects": 276,
-        "behaviours": 140,
-        "collisions": 88,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 58,
+        "behaviours": 16,
+        "collisions": 5,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -91,12 +87,11 @@
       "name": "LEVEL003",
       "order": 4,
       "counts": {
-        "layers": 23,
-        "objects": 259,
-        "behaviours": 137,
-        "collisions": 87,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 41,
+        "behaviours": 13,
+        "collisions": 4,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -115,12 +110,11 @@
       "name": "LEVEL004",
       "order": 5,
       "counts": {
-        "layers": 23,
-        "objects": 299,
-        "behaviours": 138,
-        "collisions": 87,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 81,
+        "behaviours": 14,
+        "collisions": 4,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -139,12 +133,11 @@
       "name": "LEVEL005",
       "order": 6,
       "counts": {
-        "layers": 23,
-        "objects": 275,
-        "behaviours": 146,
-        "collisions": 93,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 57,
+        "behaviours": 22,
+        "collisions": 10,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -163,12 +156,11 @@
       "name": "LEVEL006",
       "order": 7,
       "counts": {
-        "layers": 23,
-        "objects": 287,
-        "behaviours": 138,
-        "collisions": 87,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 69,
+        "behaviours": 14,
+        "collisions": 4,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -187,12 +179,11 @@
       "name": "LEVEL007",
       "order": 8,
       "counts": {
-        "layers": 23,
-        "objects": 290,
-        "behaviours": 137,
-        "collisions": 88,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 72,
+        "behaviours": 13,
+        "collisions": 5,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -212,12 +203,11 @@
       "name": "LEVEL008",
       "order": 9,
       "counts": {
-        "layers": 23,
-        "objects": 268,
-        "behaviours": 138,
-        "collisions": 87,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 50,
+        "behaviours": 14,
+        "collisions": 4,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -236,12 +226,11 @@
       "name": "LEVEL009",
       "order": 10,
       "counts": {
-        "layers": 23,
-        "objects": 263,
-        "behaviours": 149,
-        "collisions": 103,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 45,
+        "behaviours": 25,
+        "collisions": 20,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -259,12 +248,11 @@
       "name": "LEVEL010",
       "order": 11,
       "counts": {
-        "layers": 23,
-        "objects": 269,
-        "behaviours": 147,
-        "collisions": 107,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 51,
+        "behaviours": 23,
+        "collisions": 24,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -282,12 +270,11 @@
       "name": "LEVEL011",
       "order": 12,
       "counts": {
-        "layers": 23,
-        "objects": 272,
-        "behaviours": 152,
-        "collisions": 113,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 54,
+        "behaviours": 28,
+        "collisions": 30,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -305,12 +292,11 @@
       "name": "LEVEL012",
       "order": 13,
       "counts": {
-        "layers": 23,
-        "objects": 331,
-        "behaviours": 150,
-        "collisions": 98,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 113,
+        "behaviours": 26,
+        "collisions": 15,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -328,12 +314,11 @@
       "name": "LEVEL013",
       "order": 14,
       "counts": {
-        "layers": 23,
-        "objects": 290,
-        "behaviours": 151,
-        "collisions": 103,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 72,
+        "behaviours": 27,
+        "collisions": 20,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -352,12 +337,11 @@
       "name": "LEVEL014",
       "order": 15,
       "counts": {
-        "layers": 23,
-        "objects": 327,
-        "behaviours": 139,
-        "collisions": 90,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 109,
+        "behaviours": 15,
+        "collisions": 7,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -376,12 +360,11 @@
       "name": "LEVEL015",
       "order": 16,
       "counts": {
-        "layers": 23,
-        "objects": 282,
-        "behaviours": 146,
-        "collisions": 95,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 64,
+        "behaviours": 22,
+        "collisions": 12,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -400,12 +383,11 @@
       "name": "LEVEL016",
       "order": 17,
       "counts": {
-        "layers": 23,
-        "objects": 326,
-        "behaviours": 149,
-        "collisions": 98,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 108,
+        "behaviours": 25,
+        "collisions": 15,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -425,12 +407,11 @@
       "name": "W2LEVEL005",
       "order": 18,
       "counts": {
-        "layers": 23,
-        "objects": 317,
-        "behaviours": 162,
-        "collisions": 130,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 99,
+        "behaviours": 38,
+        "collisions": 47,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -449,12 +430,11 @@
       "name": "W3LEVEL001",
       "order": 19,
       "counts": {
-        "layers": 23,
-        "objects": 440,
-        "behaviours": 203,
-        "collisions": 232,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 222,
+        "behaviours": 79,
+        "collisions": 149,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [
@@ -473,12 +453,11 @@
       "name": "W3LEVEL004",
       "order": 20,
       "counts": {
-        "layers": 23,
-        "objects": 410,
-        "behaviours": 179,
-        "collisions": 116,
-        "tileLayers": 2,
-        "events": 51
+        "layers": 9,
+        "objects": 192,
+        "behaviours": 55,
+        "collisions": 33,
+        "tileLayers": 2
       },
       "collectibles": {
         "coinIds": [

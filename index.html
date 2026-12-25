@@ -16,13 +16,15 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <style>@font-face{font-family:Oswald;src:url(./assets/fonts/Oswald.ttf)format("truetype");font-weight:400;font-style:normal;font-display:swap}html,body{color:#f2f2f2;background:#0e0e16;width:100%;height:100%;margin:0;font-family:Oswald,sans-serif;overflow:hidden}#loading{letter-spacing:2px;color:#9aa0b4;pointer-events:none;text-transform:uppercase;justify-content:center;align-items:center;font-size:28px;display:flex;position:absolute;inset:0}</style>
     <script>
-      // The splash belongs to the menu: every run starts there. The Spine viewer
-      // and `?splash=0` loads hide it before the first paint, so no flash.
+      // The splash belongs to the menu: every run starts there. The Spine viewer,
+      // the level editor and `?splash=0` loads hide it before the first paint,
+      // so no flash.
       (function () {
         try {
           var params = new URLSearchParams(window.location.search);
           if (
             params.get("viewer") === "spine" ||
+            params.get("editor") === "1" ||
             params.get("splash") === "0"
           ) {
             document.documentElement.classList.add("no-splash");
@@ -32,7 +34,7 @@
         }
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-B_ffSZxR.js"></script>
+    <script type="module" crossorigin src="./assets/index-AYQFDQlB.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Cxvk8myA.css">
   </head>
   <body>

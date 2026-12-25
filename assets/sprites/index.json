@@ -1,127 +1,7 @@
 {
-  "count": 662,
+  "count": 402,
   "basePath": "sprites",
   "sprites": {
-    "50off": {
-      "path": "sprites/UI/50off.png",
-      "atlas": "UI",
-      "width": 164,
-      "height": 194
-    },
-    "achievement001": {
-      "path": "sprites/UI/achievement001.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement002": {
-      "path": "sprites/UI/achievement002.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement003": {
-      "path": "sprites/UI/achievement003.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement004": {
-      "path": "sprites/UI/achievement004.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement005": {
-      "path": "sprites/UI/achievement005.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement006": {
-      "path": "sprites/UI/achievement006.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement007": {
-      "path": "sprites/UI/achievement007.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement008": {
-      "path": "sprites/UI/achievement008.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement009": {
-      "path": "sprites/UI/achievement009.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement010": {
-      "path": "sprites/UI/achievement010.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement011": {
-      "path": "sprites/UI/achievement011.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement012": {
-      "path": "sprites/UI/achievement012.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement013": {
-      "path": "sprites/UI/achievement013.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement014": {
-      "path": "sprites/UI/achievement014.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement015": {
-      "path": "sprites/UI/achievement015.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement016": {
-      "path": "sprites/UI/achievement016.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement017": {
-      "path": "sprites/UI/achievement017.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement018": {
-      "path": "sprites/UI/achievement018.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
-    "achievement019": {
-      "path": "sprites/UI/achievement019.png",
-      "atlas": "UI",
-      "width": 256,
-      "height": 256
-    },
     "arrow": {
       "path": "sprites/UI/arrow.png",
       "atlas": "UI",
@@ -145,18 +25,6 @@
       "atlas": "Common",
       "width": 8,
       "height": 5
-    },
-    "bg-glow": {
-      "path": "sprites/UI/bg-glow.png",
-      "atlas": "UI",
-      "width": 402,
-      "height": 66
-    },
-    "bg-push": {
-      "path": "sprites/UI/bg-push.png",
-      "atlas": "UI",
-      "width": 308,
-      "height": 191
     },
     "bg-w0-light-down": {
       "path": "sprites/Lights/bg-w0-light-down.png",
@@ -260,12 +128,6 @@
       "width": 262,
       "height": 428
     },
-    "bg-w1-prof1-1": {
-      "path": "sprites/BG1/bg-w1-prof1-1.png",
-      "atlas": "BG1",
-      "width": 436,
-      "height": 153
-    },
     "bg-w1-prof1-2": {
       "path": "sprites/BG1/bg-w1-prof1-2.png",
       "atlas": "BG1",
@@ -296,12 +158,6 @@
       "width": 268,
       "height": 237
     },
-    "bg-w1-prof2-2": {
-      "path": "sprites/BG1/bg-w1-prof2-2.png",
-      "atlas": "BG1",
-      "width": 225,
-      "height": 283
-    },
     "bg-w1-prof2-3": {
       "path": "sprites/BG1/bg-w1-prof2-3.png",
       "atlas": "BG1",
@@ -313,24 +169,6 @@
       "atlas": "BG1",
       "width": 286,
       "height": 235
-    },
-    "bg-w2-background": {
-      "path": "sprites/BG2/bg-w2-background.png",
-      "atlas": "BG2",
-      "width": 8,
-      "height": 8
-    },
-    "bg-w2-light-down": {
-      "path": "sprites/Lights/bg-w2-light-down.png",
-      "atlas": "Lights",
-      "width": 1,
-      "height": 41
-    },
-    "bg-w2-light-up": {
-      "path": "sprites/Lights/bg-w2-light-up.png",
-      "atlas": "Lights",
-      "width": 262,
-      "height": 428
     },
     "bg-w2-prof1-1": {
       "path": "sprites/BG2/bg-w2-prof1-1.png",
@@ -560,30 +398,6 @@
       "width": 48,
       "height": 22
     },
-    "bubble": {
-      "path": "sprites/bubbles_pack/Bubble.png",
-      "atlas": "bubbles_pack",
-      "width": 116,
-      "height": 116
-    },
-    "bubble02": {
-      "path": "sprites/bubbles_pack/Bubble02.png",
-      "atlas": "bubbles_pack",
-      "width": 116,
-      "height": 107
-    },
-    "bubblepopup": {
-      "path": "sprites/bubbles_pack/bubblepopup.png",
-      "atlas": "bubbles_pack",
-      "width": 38,
-      "height": 37
-    },
-    "bubbleshine": {
-      "path": "sprites/bubbles_pack/bubbleshine.png",
-      "atlas": "bubbles_pack",
-      "width": 20,
-      "height": 20
-    },
     "char00_efects_s1": {
       "path": "sprites/Char/Char00_Efects_s1.png",
       "atlas": "Char",
@@ -626,30 +440,6 @@
       "width": 54,
       "height": 22
     },
-    "char00_frente_frente-boca": {
-      "path": "sprites/Char/Char00_Frente_frente-boca.png",
-      "atlas": "Char",
-      "width": 63,
-      "height": 23
-    },
-    "char00_frente_frente-body": {
-      "path": "sprites/Char/Char00_Frente_frente-body.png",
-      "atlas": "Char",
-      "width": 79,
-      "height": 60
-    },
-    "char00_frente_frente-cuernitos": {
-      "path": "sprites/Char/Char00_Frente_frente-cuernitos.png",
-      "atlas": "Char",
-      "width": 75,
-      "height": 19
-    },
-    "char00_frente_frente-dientes": {
-      "path": "sprites/Char/Char00_Frente_frente-dientes.png",
-      "atlas": "Char",
-      "width": 63,
-      "height": 22
-    },
     "char00_muerte_blod-1": {
       "path": "sprites/Char/Char00_Muerte_blod-1.png",
       "atlas": "Char",
@@ -661,12 +451,6 @@
       "atlas": "Char",
       "width": 165,
       "height": 165
-    },
-    "char00_muerte_escorso-body": {
-      "path": "sprites/Char/Char00_Muerte_escorso-body.png",
-      "atlas": "Char",
-      "width": 79,
-      "height": 62
     },
     "char00_muerte_extremidad": {
       "path": "sprites/Char/Char00_Muerte_extremidad.png",
@@ -734,12 +518,6 @@
       "width": 21,
       "height": 21
     },
-    "char00_para_todas_las_poses_ojo-blanco": {
-      "path": "sprites/Char/Char00_Para_todas_las_poses_ojo-blanco.png",
-      "atlas": "Char",
-      "width": 29,
-      "height": 31
-    },
     "char00_para_todas_las_poses_ojo-parpado-inferior": {
       "path": "sprites/Char/Char00_Para_todas_las_poses_ojo-parpado-inferior.png",
       "atlas": "Char",
@@ -764,30 +542,6 @@
       "width": 23,
       "height": 16
     },
-    "char00_perfil_perfil-boca": {
-      "path": "sprites/Char/Char00_Perfil_perfil-boca.png",
-      "atlas": "Char",
-      "width": 39,
-      "height": 22
-    },
-    "char00_perfil_perfil-body": {
-      "path": "sprites/Char/Char00_Perfil_perfil-body.png",
-      "atlas": "Char",
-      "width": 72,
-      "height": 62
-    },
-    "char00_perfil_perfil-cuernitos": {
-      "path": "sprites/Char/Char00_Perfil_perfil-cuernitos.png",
-      "atlas": "Char",
-      "width": 45,
-      "height": 19
-    },
-    "char00_perfil_perfil-dientes": {
-      "path": "sprites/Char/Char00_Perfil_perfil-dientes.png",
-      "atlas": "Char",
-      "width": 48,
-      "height": 25
-    },
     "char01_antena-frontal-01": {
       "path": "sprites/Char/Char01_antena-frontal-01.png",
       "atlas": "Char",
@@ -806,12 +560,6 @@
       "width": 35,
       "height": 47
     },
-    "char01_antena-trasera-02": {
-      "path": "sprites/Char/Char01_antena-trasera-02.png",
-      "atlas": "Char",
-      "width": 30,
-      "height": 28
-    },
     "char01_boca": {
       "path": "sprites/Char/Char01_boca.png",
       "atlas": "Char",
@@ -824,23 +572,11 @@
       "width": 75,
       "height": 57
     },
-    "char01_brazo-der": {
-      "path": "sprites/Char/Char01_brazo-der.png",
-      "atlas": "Char",
-      "width": 36,
-      "height": 41
-    },
     "char01_brazo-izq": {
       "path": "sprites/Char/Char01_brazo-izq.png",
       "atlas": "Char",
       "width": 36,
       "height": 40
-    },
-    "char01_ceja-der": {
-      "path": "sprites/Char/Char01_ceja-der.png",
-      "atlas": "Char",
-      "width": 15,
-      "height": 18
     },
     "char01_ceja-izq": {
       "path": "sprites/Char/Char01_ceja-izq.png",
@@ -848,35 +584,11 @@
       "width": 36,
       "height": 20
     },
-    "char01_contorno-ojo-der": {
-      "path": "sprites/Char/Char01_contorno-ojo-der.png",
-      "atlas": "Char",
-      "width": 18,
-      "height": 27
-    },
-    "char01_contorno-ojo-izq": {
-      "path": "sprites/Char/Char01_contorno-ojo-izq.png",
-      "atlas": "Char",
-      "width": 37,
-      "height": 32
-    },
     "char01_contorno-ojo2": {
       "path": "sprites/Char/Char01_contorno-ojo2.png",
       "atlas": "Char",
       "width": 35,
       "height": 27
-    },
-    "char01_escorso-body": {
-      "path": "sprites/Char/Char01_escorso-body.png",
-      "atlas": "Char",
-      "width": 79,
-      "height": 62
-    },
-    "char01_layer_55": {
-      "path": "sprites/Char/Char01_Layer_55.png",
-      "atlas": "Char",
-      "width": 53,
-      "height": 23
     },
     "char01_muerte_extremidad_1": {
       "path": "sprites/Char/Char01_Muerte_extremidad_1.png",
@@ -926,40 +638,16 @@
       "width": 69,
       "height": 71
     },
-    "char01_ojo-der": {
-      "path": "sprites/Char/Char01_ojo-der.png",
-      "atlas": "Char",
-      "width": 14,
-      "height": 19
-    },
-    "char01_ojo-izq": {
-      "path": "sprites/Char/Char01_ojo-izq.png",
-      "atlas": "Char",
-      "width": 28,
-      "height": 21
-    },
     "char01_parpado-der-00": {
       "path": "sprites/Char/Char01_parpado-der-00.png",
       "atlas": "Char",
       "width": 15,
       "height": 23
     },
-    "char01_parpado-der-01": {
-      "path": "sprites/Char/Char01_parpado-der-01.png",
-      "atlas": "Char",
-      "width": 8,
-      "height": 23
-    },
     "char01_parpado-izq-00": {
       "path": "sprites/Char/Char01_parpado-izq-00.png",
       "atlas": "Char",
       "width": 21,
-      "height": 24
-    },
-    "char01_parpado-izq-01": {
-      "path": "sprites/Char/Char01_parpado-izq-01.png",
-      "atlas": "Char",
-      "width": 11,
       "height": 24
     },
     "char01_pata-der": {
@@ -979,12 +667,6 @@
       "atlas": "Char",
       "width": 6,
       "height": 14
-    },
-    "char01_shape_10_copy": {
-      "path": "sprites/Char/Char01_Shape_10_copy.png",
-      "atlas": "Char",
-      "width": 4,
-      "height": 13
     },
     "char02_body": {
       "path": "sprites/Char/Char02_body.png",
@@ -1076,29 +758,11 @@
       "width": 4,
       "height": 10
     },
-    "char03_antena-der": {
-      "path": "sprites/Char/Char03_antena-der.png",
-      "atlas": "Char",
-      "width": 25,
-      "height": 48
-    },
-    "char03_antena-izq": {
-      "path": "sprites/Char/Char03_antena-izq.png",
-      "atlas": "Char",
-      "width": 25,
-      "height": 48
-    },
     "char03_body": {
       "path": "sprites/Char/Char03_body.png",
       "atlas": "Char",
       "width": 63,
       "height": 60
-    },
-    "char03_brazo-der": {
-      "path": "sprites/Char/Char03_brazo-der.png",
-      "atlas": "Char",
-      "width": 19,
-      "height": 16
     },
     "char03_brazo-izq": {
       "path": "sprites/Char/Char03_brazo-izq.png",
@@ -1208,18 +872,6 @@
       "width": 45,
       "height": 36
     },
-    "char04_contorno-ojo-der": {
-      "path": "sprites/Char/Char04_contorno-ojo-der.png",
-      "atlas": "Char",
-      "width": 29,
-      "height": 32
-    },
-    "char04_contorno-ojo-izq": {
-      "path": "sprites/Char/Char04_contorno-ojo-izq.png",
-      "atlas": "Char",
-      "width": 45,
-      "height": 36
-    },
     "char04_muerte_blood": {
       "path": "sprites/Char/Char04_Muerte_blood.png",
       "atlas": "Char",
@@ -1268,47 +920,17 @@
       "width": 63,
       "height": 46
     },
-    "char04_ojo-der": {
-      "path": "sprites/Char/Char04_ojo-der.png",
-      "atlas": "Char",
-      "width": 17,
-      "height": 26
-    },
-    "char04_ojo-izq": {
-      "path": "sprites/Char/Char04_ojo-izq.png",
-      "atlas": "Char",
-      "width": 28,
-      "height": 29
-    },
     "char04_parpado-alto-00": {
       "path": "sprites/Char/Char04_parpado-alto-00.png",
       "atlas": "Char",
       "width": 30,
       "height": 23
     },
-    "char04_parpado-alto-01": {
-      "path": "sprites/Char/Char04_parpado-alto-01.png",
-      "atlas": "Char",
-      "width": 20,
-      "height": 20
-    },
     "char04_parpado-bajo-00": {
       "path": "sprites/Char/Char04_parpado-bajo-00.png",
       "atlas": "Char",
       "width": 30,
       "height": 12
-    },
-    "char04_parpado-bajo-01": {
-      "path": "sprites/Char/Char04_parpado-bajo-01.png",
-      "atlas": "Char",
-      "width": 20,
-      "height": 11
-    },
-    "char04_pupila-der": {
-      "path": "sprites/Char/Char04_pupila-der.png",
-      "atlas": "Char",
-      "width": 11,
-      "height": 9
     },
     "char04_pupila-izq": {
       "path": "sprites/Char/Char04_pupila-izq.png",
@@ -1508,12 +1130,6 @@
       "width": 137,
       "height": 106
     },
-    "char06_muerte_p6_cenizas_-_copia": {
-      "path": "sprites/Char/Char06_Muerte_p6_cenizas_-_copia.png",
-      "atlas": "Char",
-      "width": 137,
-      "height": 106
-    },
     "char06_muerte_p6a": {
       "path": "sprites/Char/Char06_Muerte_p6a.png",
       "atlas": "Char",
@@ -1538,12 +1154,6 @@
       "width": 53,
       "height": 40
     },
-    "char06_ojo-izq": {
-      "path": "sprites/Char/Char06_ojo-izq.png",
-      "atlas": "Char",
-      "width": 23,
-      "height": 17
-    },
     "char06_parpado-inferior-izq": {
       "path": "sprites/Char/Char06_parpado-inferior-izq.png",
       "atlas": "Char",
@@ -1567,12 +1177,6 @@
       "atlas": "Char",
       "width": 22,
       "height": 34
-    },
-    "characters_pop_up_final": {
-      "path": "sprites/UI/characters_pop_up_final.png",
-      "atlas": "UI",
-      "width": 385,
-      "height": 169
     },
     "coin": {
       "path": "sprites/Common/coin.png",
@@ -1640,12 +1244,6 @@
       "width": 147,
       "height": 147
     },
-    "deco09": {
-      "path": "sprites/Deco/deco09.png",
-      "atlas": "Deco",
-      "width": 189,
-      "height": 93
-    },
     "deco10": {
       "path": "sprites/Deco/deco10.png",
       "atlas": "Deco",
@@ -1700,44 +1298,8 @@
       "width": 112,
       "height": 100
     },
-    "destroyable-tile-1": {
-      "path": "sprites/Common/destroyable-tile-1.png",
-      "atlas": "Common",
-      "width": 53,
-      "height": 214
-    },
-    "destroyable-tile-2": {
-      "path": "sprites/Common/destroyable-tile-2.png",
-      "atlas": "Common",
-      "width": 53,
-      "height": 214
-    },
-    "destroyable-tile-3": {
-      "path": "sprites/Common/destroyable-tile-3.png",
-      "atlas": "Common",
-      "width": 53,
-      "height": 214
-    },
     "destroyable-tile-4": {
       "path": "sprites/Common/destroyable-tile-4.png",
-      "atlas": "Common",
-      "width": 53,
-      "height": 214
-    },
-    "destroyable-tile-5": {
-      "path": "sprites/Common/destroyable-tile-5.png",
-      "atlas": "Common",
-      "width": 53,
-      "height": 214
-    },
-    "destroyable-tile-6": {
-      "path": "sprites/Common/destroyable-tile-6.png",
-      "atlas": "Common",
-      "width": 53,
-      "height": 214
-    },
-    "destroyable-tile-7": {
-      "path": "sprites/Common/destroyable-tile-7.png",
       "atlas": "Common",
       "width": 53,
       "height": 214
@@ -1748,68 +1310,8 @@
       "width": 6,
       "height": 6
     },
-    "explotion-01": {
-      "path": "sprites/Common/explotion-01.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-02": {
-      "path": "sprites/Common/explotion-02.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-03": {
-      "path": "sprites/Common/explotion-03.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-04": {
-      "path": "sprites/Common/explotion-04.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-05": {
-      "path": "sprites/Common/explotion-05.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
     "explotion-06": {
       "path": "sprites/Common/explotion-06.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-07": {
-      "path": "sprites/Common/explotion-07.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-08": {
-      "path": "sprites/Common/explotion-08.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-09": {
-      "path": "sprites/Common/explotion-09.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-10": {
-      "path": "sprites/Common/explotion-10.png",
-      "atlas": "Common",
-      "width": 144,
-      "height": 156
-    },
-    "explotion-11": {
-      "path": "sprites/Common/explotion-11.png",
       "atlas": "Common",
       "width": 144,
       "height": 156
@@ -1838,65 +1340,11 @@
       "width": 19,
       "height": 91
     },
-    "iap-item-01": {
-      "path": "sprites/UI/iap-item-01.png",
-      "atlas": "UI",
-      "width": 357,
-      "height": 432
-    },
-    "iap-item-02": {
-      "path": "sprites/UI/iap-item-02.png",
-      "atlas": "UI",
-      "width": 357,
-      "height": 432
-    },
-    "iap-item-03": {
-      "path": "sprites/UI/iap-item-03.png",
-      "atlas": "UI",
-      "width": 357,
-      "height": 432
-    },
-    "iap-item-04": {
-      "path": "sprites/UI/iap-item-04.png",
-      "atlas": "UI",
-      "width": 357,
-      "height": 432
-    },
-    "ico-achievements": {
-      "path": "sprites/UI/ico-achievements.png",
-      "atlas": "UI",
-      "width": 68,
-      "height": 57
-    },
-    "ico-video": {
-      "path": "sprites/UI/ico-video.png",
-      "atlas": "UI",
-      "width": 243,
-      "height": 240
-    },
-    "ico-video-2": {
-      "path": "sprites/UI/ico-video-2.png",
-      "atlas": "UI",
-      "width": 171,
-      "height": 256
-    },
     "ig-coin-gold": {
       "path": "sprites/Common/ig-coin-gold.png",
       "atlas": "Common",
       "width": 39,
       "height": 63
-    },
-    "img-starter-01": {
-      "path": "sprites/UI/img-starter-01.png",
-      "atlas": "UI",
-      "width": 548,
-      "height": 460
-    },
-    "img-starter-02": {
-      "path": "sprites/UI/img-starter-02.png",
-      "atlas": "UI",
-      "width": 635,
-      "height": 427
     },
     "ingame-ui-ico-money": {
       "path": "sprites/Common/ingame-ui-ico-money.png",
@@ -1921,36 +1369,6 @@
       "atlas": "Common",
       "width": 7,
       "height": 10
-    },
-    "laser-glow-1": {
-      "path": "sprites/Common/laser-glow-1.png",
-      "atlas": "Common",
-      "width": 108,
-      "height": 142
-    },
-    "laser-glow-2": {
-      "path": "sprites/Common/laser-glow-2.png",
-      "atlas": "Common",
-      "width": 108,
-      "height": 142
-    },
-    "laser-glow-3": {
-      "path": "sprites/Common/laser-glow-3.png",
-      "atlas": "Common",
-      "width": 108,
-      "height": 142
-    },
-    "light-bottom-right": {
-      "path": "sprites/Lights/light-bottom-right.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
-    },
-    "light-corner-bl": {
-      "path": "sprites/Lights/light-corner-bl.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
     },
     "light-double": {
       "path": "sprites/Lights/light-double.png",
@@ -1982,48 +1400,6 @@
       "width": 48,
       "height": 48
     },
-    "light-top": {
-      "path": "sprites/Lights/light-top.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
-    },
-    "light-top-left": {
-      "path": "sprites/Lights/light-top-left.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
-    },
-    "light-top-right": {
-      "path": "sprites/Lights/light-top-right.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
-    },
-    "light-wall-left": {
-      "path": "sprites/Lights/light-wall-left.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
-    },
-    "light-wall-left-fade": {
-      "path": "sprites/Lights/light-wall-left-fade.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
-    },
-    "light-wall-right": {
-      "path": "sprites/Lights/light-wall-right.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
-    },
-    "light-wall-right-fade": {
-      "path": "sprites/Lights/light-wall-right-fade.png",
-      "atlas": "Lights",
-      "width": 48,
-      "height": 48
-    },
     "light01": {
       "path": "sprites/Lights/light01.png",
       "atlas": "Lights",
@@ -2036,23 +1412,11 @@
       "width": 262,
       "height": 428
     },
-    "light03": {
-      "path": "sprites/Lights/light03.png",
-      "atlas": "Lights",
-      "width": 485,
-      "height": 534
-    },
     "light04": {
       "path": "sprites/Lights/light04.png",
       "atlas": "Lights",
       "width": 422,
       "height": 422
-    },
-    "light05": {
-      "path": "sprites/Lights/light05.png",
-      "atlas": "Lights",
-      "width": 62,
-      "height": 61
     },
     "light06": {
       "path": "sprites/Lights/light06.png",
@@ -2083,24 +1447,6 @@
       "atlas": "Common",
       "width": 52,
       "height": 43
-    },
-    "obstacle-fan-1": {
-      "path": "sprites/Common/obstacle-fan-1.png",
-      "atlas": "Common",
-      "width": 108,
-      "height": 33
-    },
-    "obstacle-fan-2": {
-      "path": "sprites/Common/obstacle-fan-2.png",
-      "atlas": "Common",
-      "width": 108,
-      "height": 33
-    },
-    "obstacle-fan-3": {
-      "path": "sprites/Common/obstacle-fan-3.png",
-      "atlas": "Common",
-      "width": 108,
-      "height": 33
     },
     "obstacle-fan-base": {
       "path": "sprites/Common/obstacle-fan-base.png",
@@ -2150,12 +1496,6 @@
       "width": 32,
       "height": 26
     },
-    "obstacle-laser-particle": {
-      "path": "sprites/Common/obstacle-laser-particle.png",
-      "atlas": "Common",
-      "width": 65,
-      "height": 101
-    },
     "obstacle-pinches2-b0": {
       "path": "sprites/Common/obstacle-pinches2-b0.png",
       "atlas": "Common",
@@ -2180,29 +1520,11 @@
       "width": 18,
       "height": 46
     },
-    "obstacle-rocket-2": {
-      "path": "sprites/Common/obstacle-rocket-2.png",
-      "atlas": "Common",
-      "width": 18,
-      "height": 59
-    },
-    "obstacle-rocket-3": {
-      "path": "sprites/Common/obstacle-rocket-3.png",
-      "atlas": "Common",
-      "width": 24,
-      "height": 66
-    },
     "obstacle-rocket-4": {
       "path": "sprites/Common/obstacle-rocket-4.png",
       "atlas": "Common",
       "width": 36,
       "height": 73
-    },
-    "obstacle-rocket-fire": {
-      "path": "sprites/Common/obstacle-rocket-fire.png",
-      "atlas": "Common",
-      "width": 26,
-      "height": 94
     },
     "obstacle-rocket-launcher": {
       "path": "sprites/Common/obstacle-rocket-launcher.png",
@@ -2270,42 +1592,6 @@
       "width": 97,
       "height": 97
     },
-    "obstacle-ventilador-b1-0": {
-      "path": "sprites/Common/obstacle-ventilador-b1-0.png",
-      "atlas": "Common",
-      "width": 107,
-      "height": 41
-    },
-    "obstacle-ventilador-b1-1": {
-      "path": "sprites/Common/obstacle-ventilador-b1-1.png",
-      "atlas": "Common",
-      "width": 107,
-      "height": 38
-    },
-    "obstacle-ventilador-b1-2": {
-      "path": "sprites/Common/obstacle-ventilador-b1-2.png",
-      "atlas": "Common",
-      "width": 108,
-      "height": 35
-    },
-    "obstacle-ventilador-b2-1": {
-      "path": "sprites/Common/obstacle-ventilador-b2-1.png",
-      "atlas": "Common",
-      "width": 107,
-      "height": 41
-    },
-    "obstacle-ventilador-b2-2": {
-      "path": "sprites/Common/obstacle-ventilador-b2-2.png",
-      "atlas": "Common",
-      "width": 107,
-      "height": 38
-    },
-    "obstacle-ventilador-b2-3": {
-      "path": "sprites/Common/obstacle-ventilador-b2-3.png",
-      "atlas": "Common",
-      "width": 108,
-      "height": 35
-    },
     "power_anim_00": {
       "path": "sprites/Char/power_ANIM_00.png",
       "atlas": "Char",
@@ -2341,174 +1627,6 @@
       "atlas": "Lights",
       "width": 110,
       "height": 110
-    },
-    "sombra": {
-      "path": "sprites/UI/sombra.png",
-      "atlas": "UI",
-      "width": 522,
-      "height": 164
-    },
-    "spec-deco01": {
-      "path": "sprites/Deco/spec-deco01.png",
-      "atlas": "Deco",
-      "width": 46,
-      "height": 76
-    },
-    "spec-deco02": {
-      "path": "sprites/Deco/spec-deco02.png",
-      "atlas": "Deco",
-      "width": 76,
-      "height": 76
-    },
-    "spec-deco03": {
-      "path": "sprites/Deco/spec-deco03.png",
-      "atlas": "Deco",
-      "width": 76,
-      "height": 76
-    },
-    "spec-deco04": {
-      "path": "sprites/Deco/spec-deco04.png",
-      "atlas": "Deco",
-      "width": 25,
-      "height": 34
-    },
-    "spec-deco05": {
-      "path": "sprites/Deco/spec-deco05.png",
-      "atlas": "Deco",
-      "width": 20,
-      "height": 21
-    },
-    "spec-deco06": {
-      "path": "sprites/Deco/spec-deco06.png",
-      "atlas": "Deco",
-      "width": 17,
-      "height": 24
-    },
-    "spec-deco07": {
-      "path": "sprites/Deco/spec-deco07.png",
-      "atlas": "Deco",
-      "width": 78,
-      "height": 78
-    },
-    "spec-deco08": {
-      "path": "sprites/Deco/spec-deco08.png",
-      "atlas": "Deco",
-      "width": 47,
-      "height": 52
-    },
-    "spec-deco09": {
-      "path": "sprites/Deco/spec-deco09.png",
-      "atlas": "Deco",
-      "width": 64,
-      "height": 67
-    },
-    "spec-deco10": {
-      "path": "sprites/Deco/spec-deco10.png",
-      "atlas": "Deco",
-      "width": 81,
-      "height": 154
-    },
-    "spec-deco11": {
-      "path": "sprites/Deco/spec-deco11.png",
-      "atlas": "Deco",
-      "width": 50,
-      "height": 57
-    },
-    "spec-deco12": {
-      "path": "sprites/Deco/spec-deco12.png",
-      "atlas": "Deco",
-      "width": 67,
-      "height": 70
-    },
-    "spec-deco13": {
-      "path": "sprites/Deco/spec-deco13.png",
-      "atlas": "Deco",
-      "width": 54,
-      "height": 77
-    },
-    "spec-deco14": {
-      "path": "sprites/Deco/spec-deco14.png",
-      "atlas": "Deco",
-      "width": 65,
-      "height": 77
-    },
-    "spec-deco15": {
-      "path": "sprites/Deco/spec-deco15.png",
-      "atlas": "Deco",
-      "width": 75,
-      "height": 55
-    },
-    "spec-deco16": {
-      "path": "sprites/Deco/spec-deco16.png",
-      "atlas": "Deco",
-      "width": 9,
-      "height": 62
-    },
-    "spec-deco17": {
-      "path": "sprites/Deco/spec-deco17.png",
-      "atlas": "Deco",
-      "width": 62,
-      "height": 9
-    },
-    "spec-deco18": {
-      "path": "sprites/Deco/spec-deco18.png",
-      "atlas": "Deco",
-      "width": 51,
-      "height": 70
-    },
-    "spec-deco19": {
-      "path": "sprites/Deco/spec-deco19.png",
-      "atlas": "Deco",
-      "width": 124,
-      "height": 41
-    },
-    "spec-deco20": {
-      "path": "sprites/Deco/spec-deco20.png",
-      "atlas": "Deco",
-      "width": 16,
-      "height": 41
-    },
-    "spec-deco21": {
-      "path": "sprites/Deco/spec-deco21.png",
-      "atlas": "Deco",
-      "width": 35,
-      "height": 20
-    },
-    "spec-deco22": {
-      "path": "sprites/Deco/spec-deco22.png",
-      "atlas": "Deco",
-      "width": 48,
-      "height": 48
-    },
-    "spec-deco23": {
-      "path": "sprites/Deco/spec-deco23.png",
-      "atlas": "Deco",
-      "width": 26,
-      "height": 34
-    },
-    "spec-deco24": {
-      "path": "sprites/Deco/spec-deco24.png",
-      "atlas": "Deco",
-      "width": 26,
-      "height": 34
-    },
-    "spec-deco25": {
-      "path": "sprites/Deco/spec-deco25.png",
-      "atlas": "Deco",
-      "width": 76,
-      "height": 138
-    },
-    "spec-deco26": {
-      "path": "sprites/Deco/spec-deco26.png",
-      "atlas": "Deco",
-      "width": 57,
-      "height": 68
-    },
-    "spec-deco27": {
-      "path": "sprites/Deco/spec-deco27.png",
-      "atlas": "Deco",
-      "width": 62,
-      "height": 87
     },
     "tutorial-arrow-1-00": {
       "path": "sprites/Char/tutorial-arrow-1-00.png",
@@ -2594,54 +1712,6 @@
       "width": 202,
       "height": 755
     },
-    "ui-1-03-1": {
-      "path": "sprites/UI/ui-1-03-1.png",
-      "atlas": "UI",
-      "width": 229,
-      "height": 910
-    },
-    "ui-1-04": {
-      "path": "sprites/UI/ui-1-04.png",
-      "atlas": "UI",
-      "width": 272,
-      "height": 172
-    },
-    "ui-1-05": {
-      "path": "sprites/UI/ui-1-05.png",
-      "atlas": "UI",
-      "width": 750,
-      "height": 207
-    },
-    "ui-1-05-1": {
-      "path": "sprites/UI/ui-1-05-1.png",
-      "atlas": "UI",
-      "width": 85,
-      "height": 33
-    },
-    "ui-1-06": {
-      "path": "sprites/UI/ui-1-06.png",
-      "atlas": "UI",
-      "width": 162,
-      "height": 164
-    },
-    "ui-1-06-1": {
-      "path": "sprites/UI/ui-1-06-1.png",
-      "atlas": "UI",
-      "width": 243,
-      "height": 243
-    },
-    "ui-1-06-2": {
-      "path": "sprites/UI/ui-1-06-2.png",
-      "atlas": "UI",
-      "width": 334,
-      "height": 333
-    },
-    "ui-1-09": {
-      "path": "sprites/UI/ui-1-09.png",
-      "atlas": "UI",
-      "width": 137,
-      "height": 137
-    },
     "ui-2-04": {
       "path": "sprites/Deco/ui-2-04.png",
       "atlas": "Deco",
@@ -2677,36 +1747,6 @@
       "atlas": "UI",
       "width": 120,
       "height": 117
-    },
-    "ui-bg-btn-red": {
-      "path": "sprites/UI/ui-bg-btn-red.png",
-      "atlas": "UI",
-      "width": 270,
-      "height": 107
-    },
-    "ui-bg-btn-verde-buy": {
-      "path": "sprites/UI/ui-bg-btn-verde-buy.png",
-      "atlas": "UI",
-      "width": 270,
-      "height": 107
-    },
-    "ui-bg-btn-verde-chico": {
-      "path": "sprites/UI/ui-bg-btn-verde-chico.png",
-      "atlas": "UI",
-      "width": 102,
-      "height": 102
-    },
-    "ui-bg-btn-verde-grande": {
-      "path": "sprites/UI/ui-bg-btn-verde-grande.png",
-      "atlas": "UI",
-      "width": 118,
-      "height": 115
-    },
-    "ui-bg-coins": {
-      "path": "sprites/UI/ui-bg-coins.png",
-      "atlas": "UI",
-      "width": 151,
-      "height": 61
     },
     "ui-bg-levels": {
       "path": "sprites/UI/ui-bg-levels.png",
@@ -2744,30 +1784,6 @@
       "width": 145,
       "height": 136
     },
-    "ui-bg-tutorials-image": {
-      "path": "sprites/UI/ui-bg-tutorials-image.png",
-      "atlas": "UI",
-      "width": 383,
-      "height": 267
-    },
-    "ui-bg-tutorials-image2": {
-      "path": "sprites/UI/ui-bg-tutorials-image2.png",
-      "atlas": "UI",
-      "width": 383,
-      "height": 267
-    },
-    "ui-bg-worlds-lock": {
-      "path": "sprites/UI/ui-bg-worlds-lock.png",
-      "atlas": "UI",
-      "width": 307,
-      "height": 260
-    },
-    "ui-btn-char": {
-      "path": "sprites/Common/ui-btn-char.png",
-      "atlas": "Common",
-      "width": 102,
-      "height": 102
-    },
     "ui-btn-left": {
       "path": "sprites/Common/ui-btn-left.png",
       "atlas": "Common",
@@ -2776,12 +1792,6 @@
     },
     "ui-btn-level": {
       "path": "sprites/UI/ui-btn-level.png",
-      "atlas": "UI",
-      "width": 125,
-      "height": 126
-    },
-    "ui-btn-level-complete": {
-      "path": "sprites/UI/ui-btn-level-complete.png",
       "atlas": "UI",
       "width": 125,
       "height": 126
@@ -2840,125 +1850,11 @@
       "width": 118,
       "height": 141
     },
-    "ui-char-selector-container": {
-      "path": "sprites/UI/ui-char-selector-container.png",
-      "atlas": "UI",
-      "width": 398,
-      "height": 482
-    },
-    "ui-char-selector-container-lock": {
-      "path": "sprites/UI/ui-char-selector-container-lock.png",
-      "atlas": "UI",
-      "width": 398,
-      "height": 482
-    },
-    "ui-char-selector-container-selected": {
-      "path": "sprites/UI/ui-char-selector-container-selected.png",
-      "atlas": "UI",
-      "width": 398,
-      "height": 482
-    },
-    "ui-char-selector-lock": {
-      "path": "sprites/UI/ui-char-selector-lock.png",
-      "atlas": "UI",
-      "width": 59,
-      "height": 73
-    },
-    "ui-deco-rate1": {
-      "path": "sprites/UI/ui-deco-rate1.png",
-      "atlas": "UI",
-      "width": 371,
-      "height": 235
-    },
-    "ui-deco-rate2": {
-      "path": "sprites/UI/ui-deco-rate2.png",
-      "atlas": "UI",
-      "width": 480,
-      "height": 271
-    },
-    "ui-flag-br": {
-      "path": "sprites/UI/ui-flag-br.png",
-      "atlas": "UI",
-      "width": 142,
-      "height": 141
-    },
-    "ui-flag-de": {
-      "path": "sprites/UI/ui-flag-de.png",
-      "atlas": "UI",
-      "width": 142,
-      "height": 141
-    },
-    "ui-flag-en": {
-      "path": "sprites/UI/ui-flag-en.png",
-      "atlas": "UI",
-      "width": 142,
-      "height": 141
-    },
-    "ui-flag-es": {
-      "path": "sprites/UI/ui-flag-es.png",
-      "atlas": "UI",
-      "width": 142,
-      "height": 141
-    },
-    "ui-flag-fr": {
-      "path": "sprites/UI/ui-flag-fr.png",
-      "atlas": "UI",
-      "width": 142,
-      "height": 141
-    },
-    "ui-flag-it": {
-      "path": "sprites/UI/ui-flag-it.png",
-      "atlas": "UI",
-      "width": 142,
-      "height": 141
-    },
-    "ui-flag-ru": {
-      "path": "sprites/UI/ui-flag-ru.png",
-      "atlas": "UI",
-      "width": 142,
-      "height": 141
-    },
-    "ui-ico-character": {
-      "path": "sprites/UI/ui-ico-character.png",
-      "atlas": "UI",
-      "width": 68,
-      "height": 56
-    },
-    "ui-ico-character-select-acept": {
-      "path": "sprites/UI/ui-ico-character-select-acept.png",
-      "atlas": "UI",
-      "width": 43,
-      "height": 41
-    },
     "ui-ico-character-select-cancel": {
       "path": "sprites/UI/ui-ico-character-select-cancel.png",
       "atlas": "UI",
       "width": 39,
       "height": 42
-    },
-    "ui-ico-cloud-down": {
-      "path": "sprites/UI/ui-ico-cloud-down.png",
-      "atlas": "UI",
-      "width": 81,
-      "height": 63
-    },
-    "ui-ico-cloud-edit": {
-      "path": "sprites/UI/ui-ico-cloud-edit.png",
-      "atlas": "UI",
-      "width": 81,
-      "height": 62
-    },
-    "ui-ico-cloud-up": {
-      "path": "sprites/UI/ui-ico-cloud-up.png",
-      "atlas": "UI",
-      "width": 81,
-      "height": 63
-    },
-    "ui-ico-google": {
-      "path": "sprites/UI/ui-ico-google.png",
-      "atlas": "UI",
-      "width": 79,
-      "height": 59
     },
     "ui-ico-home": {
       "path": "sprites/UI/ui-ico-home.png",
@@ -2972,47 +1868,17 @@
       "width": 51,
       "height": 54
     },
-    "ui-ico-home-02": {
-      "path": "sprites/UI/ui-ico-home-02.png",
-      "atlas": "UI",
-      "width": 51,
-      "height": 54
-    },
-    "ui-ico-home-03": {
-      "path": "sprites/UI/ui-ico-home-03.png",
-      "atlas": "UI",
-      "width": 51,
-      "height": 54
-    },
     "ui-ico-home-04": {
       "path": "sprites/UI/ui-ico-home-04.png",
       "atlas": "UI",
       "width": 51,
       "height": 54
     },
-    "ui-ico-innap": {
-      "path": "sprites/UI/ui-ico-innap.png",
-      "atlas": "UI",
-      "width": 104,
-      "height": 104
-    },
-    "ui-ico-innap-on": {
-      "path": "sprites/UI/ui-ico-innap-on.png",
-      "atlas": "UI",
-      "width": 104,
-      "height": 104
-    },
     "ui-ico-levels": {
       "path": "sprites/UI/ui-ico-levels.png",
       "atlas": "UI",
       "width": 28,
       "height": 28
-    },
-    "ui-ico-money": {
-      "path": "sprites/UI/ui-ico-money.png",
-      "atlas": "UI",
-      "width": 40,
-      "height": 58
     },
     "ui-ico-music-off": {
       "path": "sprites/UI/ui-ico-music-off.png",
@@ -3050,89 +1916,11 @@
       "width": 91,
       "height": 80
     },
-    "ui-ico-store": {
-      "path": "sprites/UI/ui-ico-store.png",
-      "atlas": "UI",
-      "width": 104,
-      "height": 104
-    },
-    "ui-ico-store-on": {
-      "path": "sprites/UI/ui-ico-store-on.png",
-      "atlas": "UI",
-      "width": 104,
-      "height": 104
-    },
-    "ui-ico-time": {
-      "path": "sprites/UI/ui-ico-time.png",
-      "atlas": "UI",
-      "width": 44,
-      "height": 55
-    },
-    "ui-image-tutorial-01": {
-      "path": "sprites/UI/ui-image-tutorial-01.png",
-      "atlas": "UI",
-      "width": 383,
-      "height": 267
-    },
-    "ui-image-tutorial-02": {
-      "path": "sprites/UI/ui-image-tutorial-02.png",
-      "atlas": "UI",
-      "width": 383,
-      "height": 267
-    },
-    "ui-image-tutorial-03": {
-      "path": "sprites/UI/ui-image-tutorial-03.png",
-      "atlas": "UI",
-      "width": 383,
-      "height": 267
-    },
-    "ui-image-tutorial-04": {
-      "path": "sprites/UI/ui-image-tutorial-04.png",
-      "atlas": "UI",
-      "width": 383,
-      "height": 267
-    },
-    "ui-image-tutorial-05": {
-      "path": "sprites/UI/ui-image-tutorial-05.png",
-      "atlas": "UI",
-      "width": 383,
-      "height": 267
-    },
-    "ui-image-tutorial-06": {
-      "path": "sprites/UI/ui-image-tutorial-06.png",
-      "atlas": "UI",
-      "width": 208,
-      "height": 162
-    },
     "ui-logo": {
       "path": "sprites/UI/ui-logo.png",
       "atlas": "UI",
       "width": 608,
       "height": 335
-    },
-    "ui-logo-decorado-00": {
-      "path": "sprites/UI/ui-logo-decorado-00.png",
-      "atlas": "UI",
-      "width": 171,
-      "height": 171
-    },
-    "ui-logo-decorado-02": {
-      "path": "sprites/UI/ui-logo-decorado-02.png",
-      "atlas": "UI",
-      "width": 109,
-      "height": 110
-    },
-    "ui-logo-decorado-03": {
-      "path": "sprites/UI/ui-logo-decorado-03.png",
-      "atlas": "UI",
-      "width": 54,
-      "height": 54
-    },
-    "ui-shadow": {
-      "path": "sprites/UI/ui-shadow.png",
-      "atlas": "UI",
-      "width": 124,
-      "height": 75
     },
     "ui-star": {
       "path": "sprites/UI/ui-star.png",
@@ -3140,113 +1928,11 @@
       "width": 145,
       "height": 136
     },
-    "ui-toogle-off": {
-      "path": "sprites/UI/ui-toogle-off.png",
-      "atlas": "UI",
-      "width": 62,
-      "height": 62
-    },
-    "ui-toogle-on": {
-      "path": "sprites/UI/ui-toogle-on.png",
-      "atlas": "UI",
-      "width": 62,
-      "height": 62
-    },
-    "ui-tutorial-circle": {
-      "path": "sprites/UI/ui-tutorial-circle.png",
-      "atlas": "UI",
-      "width": 172,
-      "height": 172
-    },
-    "ui-white-square": {
-      "path": "sprites/UI/UI-white-square.png",
-      "atlas": "UI",
-      "width": 8,
-      "height": 8
-    },
-    "ui-world-select-on": {
-      "path": "sprites/UI/ui-world-select-on.png",
-      "atlas": "UI",
-      "width": 295,
-      "height": 295
-    },
-    "ui-world-selector-01": {
-      "path": "sprites/UI/ui-world-selector-01.png",
-      "atlas": "UI",
-      "width": 351,
-      "height": 331
-    },
-    "ui-world-selector-02": {
-      "path": "sprites/UI/ui-world-selector-02.png",
-      "atlas": "UI",
-      "width": 351,
-      "height": 331
-    },
-    "ui-world-selector-03": {
-      "path": "sprites/UI/ui-world-selector-03.png",
-      "atlas": "UI",
-      "width": 351,
-      "height": 331
-    },
-    "ui-world-selector-character": {
-      "path": "sprites/UI/ui-world-selector-character.png",
-      "atlas": "UI",
-      "width": 893,
-      "height": 215
-    },
-    "ui-world-selector-character-01": {
-      "path": "sprites/UI/ui-world-selector-character-01.png",
-      "atlas": "UI",
-      "width": 95,
-      "height": 71
-    },
-    "ui-world-selector-character-02": {
-      "path": "sprites/UI/ui-world-selector-character-02.png",
-      "atlas": "UI",
-      "width": 90,
-      "height": 156
-    },
-    "ui-world-selector-character-03": {
-      "path": "sprites/UI/ui-world-selector-character-03.png",
-      "atlas": "UI",
-      "width": 137,
-      "height": 139
-    },
-    "ui-world-selector-character-04": {
-      "path": "sprites/UI/ui-world-selector-character-04.png",
-      "atlas": "UI",
-      "width": 117,
-      "height": 132
-    },
-    "ui-world-selector-character-05": {
-      "path": "sprites/UI/ui-world-selector-character-05.png",
-      "atlas": "UI",
-      "width": 104,
-      "height": 98
-    },
-    "ui-world-selector-character-06": {
-      "path": "sprites/UI/ui-world-selector-character-06.png",
-      "atlas": "UI",
-      "width": 113,
-      "height": 95
-    },
-    "ui-world-selector-container": {
-      "path": "sprites/UI/ui-world-selector-container.png",
-      "atlas": "UI",
-      "width": 393,
-      "height": 589
-    },
     "white-square": {
       "path": "sprites/BG0/white-square.png",
       "atlas": "BG0",
       "width": 8,
       "height": 8
-    },
-    "wx-000-ground-breakable": {
-      "path": "sprites/Tiles/wx-000-ground-breakable.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
     },
     "wx-010-ground-solid": {
       "path": "sprites/Tiles/wx-010-ground-solid.png",
@@ -3302,50 +1988,14 @@
       "width": 48,
       "height": 48
     },
-    "wx-019-ground-solid": {
-      "path": "sprites/Tiles/wx-019-ground-solid.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-020-ground-mort": {
-      "path": "sprites/Tiles/wx-020-ground-mort.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-021-ground-mort_copia": {
-      "path": "sprites/Tiles/wx-021-ground-mort_copia.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
     "wx-022-ground-mort": {
       "path": "sprites/Tiles/wx-022-ground-mort.png",
       "atlas": "Tiles",
       "width": 48,
       "height": 48
     },
-    "wx-023-ground-mort-diaga": {
-      "path": "sprites/Tiles/wx-023-ground-mort-diaga.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
     "wx-024-ground-mort-diagb": {
       "path": "sprites/Tiles/wx-024-ground-mort-diagb.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-025-ground-mort-diagc": {
-      "path": "sprites/Tiles/wx-025-ground-mort-diagc.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-026-ground-mort-diagd": {
-      "path": "sprites/Tiles/wx-026-ground-mort-diagd.png",
       "atlas": "Tiles",
       "width": 48,
       "height": 48
@@ -3388,126 +2038,6 @@
     },
     "wx-033-trash-diagd": {
       "path": "sprites/Tiles/wx-033-trash-diagd.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-034-ground-gear": {
-      "path": "sprites/Tiles/wx-034-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-035-ground-gear": {
-      "path": "sprites/Tiles/wx-035-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-036-ground-gear_copia": {
-      "path": "sprites/Tiles/wx-036-ground-gear_copia.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-037-ground-gear": {
-      "path": "sprites/Tiles/wx-037-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-038-ground-gear": {
-      "path": "sprites/Tiles/wx-038-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-039-ground-gear": {
-      "path": "sprites/Tiles/wx-039-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-040-ground-gear": {
-      "path": "sprites/Tiles/wx-040-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-041-ground-gear": {
-      "path": "sprites/Tiles/wx-041-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-042-ground-gear": {
-      "path": "sprites/Tiles/wx-042-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-043-ground-gear": {
-      "path": "sprites/Tiles/wx-043-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-044-ground-gear": {
-      "path": "sprites/Tiles/wx-044-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-045-ground-gear": {
-      "path": "sprites/Tiles/wx-045-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-046-ground-gear": {
-      "path": "sprites/Tiles/wx-046-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-047-ground-gear": {
-      "path": "sprites/Tiles/wx-047-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-048-ground-gear": {
-      "path": "sprites/Tiles/wx-048-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-049-ground-gear": {
-      "path": "sprites/Tiles/wx-049-ground-gear.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-050-gear-diaga": {
-      "path": "sprites/Tiles/wx-050-gear-diaga.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-051-gear-diagb": {
-      "path": "sprites/Tiles/wx-051-gear-diagb.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-052-gear-diagc": {
-      "path": "sprites/Tiles/wx-052-gear-diagc.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-053-gear-diagd": {
-      "path": "sprites/Tiles/wx-053-gear-diagd.png",
       "atlas": "Tiles",
       "width": 48,
       "height": 48
@@ -3560,20 +2090,8 @@
       "width": 48,
       "height": 48
     },
-    "wx-062-ground-bigcross": {
-      "path": "sprites/Tiles/wx-062-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
     "wx-063-ground-bigcross": {
       "path": "sprites/Tiles/wx-063-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-064-ground-bigcross": {
-      "path": "sprites/Tiles/wx-064-ground-bigcross.png",
       "atlas": "Tiles",
       "width": 48,
       "height": 48
@@ -3632,18 +2150,6 @@
       "width": 48,
       "height": 48
     },
-    "wx-074-ground-bigcross": {
-      "path": "sprites/Tiles/wx-074-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-075-ground-bigcross": {
-      "path": "sprites/Tiles/wx-075-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
     "wx-076-ground-bigcross": {
       "path": "sprites/Tiles/wx-076-ground-bigcross.png",
       "atlas": "Tiles",
@@ -3656,20 +2162,8 @@
       "width": 48,
       "height": 48
     },
-    "wx-078-ground-bigcross": {
-      "path": "sprites/Tiles/wx-078-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
     "wx-079-ground-bigcross": {
       "path": "sprites/Tiles/wx-079-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-080-ground-bigcross": {
-      "path": "sprites/Tiles/wx-080-ground-bigcross.png",
       "atlas": "Tiles",
       "width": 48,
       "height": 48
@@ -3710,62 +2204,14 @@
       "width": 48,
       "height": 48
     },
-    "wx-087-ground-bigcross": {
-      "path": "sprites/Tiles/wx-087-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-088-ground-bigcross": {
-      "path": "sprites/Tiles/wx-088-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-089-ground-bigcross": {
-      "path": "sprites/Tiles/wx-089-ground-bigcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-090-ground-smallcross": {
-      "path": "sprites/Tiles/wx-090-ground-smallcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-091-ground-smallcross": {
-      "path": "sprites/Tiles/wx-091-ground-smallcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
     "wx-092-ground-smallcross": {
       "path": "sprites/Tiles/wx-092-ground-smallcross.png",
       "atlas": "Tiles",
       "width": 48,
       "height": 48
     },
-    "wx-093-ground-smallcross": {
-      "path": "sprites/Tiles/wx-093-ground-smallcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-094-ground-smallcross": {
-      "path": "sprites/Tiles/wx-094-ground-smallcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
     "wx-095-ground-smallcross": {
       "path": "sprites/Tiles/wx-095-ground-smallcross.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-096-ground-smallcross": {
-      "path": "sprites/Tiles/wx-096-ground-smallcross.png",
       "atlas": "Tiles",
       "width": 48,
       "height": 48
@@ -3844,12 +2290,6 @@
     },
     "wx-109-ground-smallcross-diagd": {
       "path": "sprites/Tiles/wx-109-ground-smallcross-diagd.png",
-      "atlas": "Tiles",
-      "width": 48,
-      "height": 48
-    },
-    "wx-110-ground-wire": {
-      "path": "sprites/Tiles/wx-110-ground-wire.png",
       "atlas": "Tiles",
       "width": 48,
       "height": 48
